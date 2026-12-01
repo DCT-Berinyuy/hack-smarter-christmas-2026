@@ -1,0 +1,22 @@
+# Lab VPN configs contain private keys
+*.ovpn
+
+# Loot: tickets, keys, hashes, dumps
+loot/
+*.ccache
+*.kirbi
+*.keytab
+*.pfx
+*.key
+*.hash
+hashes.txt
+ntds.dit
+*.dmp
+
+# Local secrets
+.env
+
+# Videos go to TikTok, not Git
+*.mp4
+*.mkv
+*.mov
