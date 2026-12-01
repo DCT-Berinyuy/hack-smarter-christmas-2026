@@ -6,7 +6,7 @@ From December 1 to 25, 2026, [Hack Smarter](https://www.hacksmarter.org/hack-sma
 
 | Day | Date | Door | Type | Status | Write-up | TikTok |
 |----:|------|------|------|:------:|----------|--------|
-| 01 | Dec 1 | MartiniAD (Easy) | AD lab | 🟡 |  |  |
+| 01 | Dec 1 | MartiniAD (Easy) | AD lab | 🟡 | [Day 01](days/day-01-martiniad/) |  |
 | 02 | Dec 2 |  |  | 🔒 |  |  |
 | 03 | Dec 3 |  |  | 🔒 |  |  |
 | 04 | Dec 4 |  |  | 🔒 |  |  |
