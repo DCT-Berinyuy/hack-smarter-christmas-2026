@@ -16,6 +16,9 @@ ntds.dit
 # Local secrets
 .env
 
+# Obsidian local workspace config
+.obsidian/
+
 # Videos go to TikTok, not Git
 *.mp4
 *.mkv
